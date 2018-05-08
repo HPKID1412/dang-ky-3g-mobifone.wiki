@@ -1,5 +1,5 @@
 `<p style="text-align: justify;"><a href="http://dichvudidong.vn/cach-dang-ky-4g-viettel.html"><strong>Cách đăng ký 4G Viettel</strong></a> cực kỳ đơn giản với chỉ 1 tin nhắn duy nhất. Tuy nhiên, để quá trình sử dụng 4G Viettel của bạn được thoải mái và tiết kiệm nhất thì bạn cần chọn cho mình gói cước thật sự phù hợp</p>
-<p style="text-align: justify;"><img class="aligncenter wp-image-58179 size-full" title="Cú pháp đăng ký 4G Viettel" src="http://dichvudidong.vn/wp-content/uploads/2017/05/dang-ky-4g-Viettel.png" alt="Đăng ký 4G Viettel" width="450" height="450" /></p>
+<p style="text-align: justify;"><img class="aligncenter wp-image-58179 size-full" title="Cú pháp đăng ký 4G Viettel" src="http://dichvudidong.vn/wp-content/uploads/2015/12/sim-internet-0.jpg" alt="Đăng ký 4G Viettel"/></p>
 
 <h2 style="text-align: justify;"><span style="font-size: 14pt;"><strong>Hướng dẫn cách đăng ký 4G Viettel đơn giản với chỉ 1 tin nhắn</strong></span></h2>
 <p style="text-align: justify;">Hiện nay, Viettel đã cung cấp rất nhiều gói cước 4G khác nhau. Bạn chỉ cần chọn cho mình gói cước phù hợp và nhắn tin theo cú pháp:</p>
