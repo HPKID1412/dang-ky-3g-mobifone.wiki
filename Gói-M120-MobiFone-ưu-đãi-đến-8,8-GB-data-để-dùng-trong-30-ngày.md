@@ -9,6 +9,7 @@ Khi dùng hết data ưu đãi, hệ thống tự động ngắt kết nối.
 Tất cả thuê bao di động trả trước và trả sau MobiFone đều được đăng ký gói M120.
 
 > >> Xem thêm [Cách đăng ký 3G Mobi](https://dichvudidong.vn/dang-ky-3g-mobifone) nếu gói M120 chưa phù hợp với bạn.
+
 ![goi M120 MobiFone](https://dichvudidong.vn/wp-content/uploads/2018/12/goi-M120-cua-MobiFone.jpg)
 ### Thông tin cần nắm khi sử dụng gói M120 của MobiFone
 Để kiểm tra dung lượng còn lại của gói: soạn **KT DATA** gửi **999**.
